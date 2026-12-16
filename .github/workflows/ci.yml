@@ -1,0 +1,24 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up -d --build
+      - name: Wait for the page to show database records
+        run: |
+          for attempt in $(seq 1 30); do
+            curl -fs http://localhost/fetch_data.php | grep -q "Student One" && exit 0
+            sleep 5
+          done
+          docker compose logs
+          exit 1

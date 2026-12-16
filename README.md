@@ -2,7 +2,7 @@
 
 **A two-container web app: a PHP page that reads records from MySQL, started with one command.**
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+[![Build](https://github.com/mohamedojaheen/docker-php-mysql/actions/workflows/ci.yml/badge.svg)](https://github.com/mohamedojaheen/docker-php-mysql/actions/workflows/ci.yml) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 
 ```mermaid
 flowchart LR
